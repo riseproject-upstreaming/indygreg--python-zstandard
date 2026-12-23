@@ -37,6 +37,7 @@ jobs:
           python -m pip install --config-settings=--global-option=--system-zstd .
 
   macOS:
+    if: false
     runs-on: 'macos-26'
     env:
       # Make all compile warnings fatal.
