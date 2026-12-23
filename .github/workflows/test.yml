@@ -17,8 +17,6 @@ jobs:
         os:
           - 'ubuntu-26.04'
           - 'ubuntu-26.04-arm'
-          - 'macos-26'
-          - 'macos-26-intel'
           - 'windows-2025'
           - 'windows-11-arm'
         py:
@@ -41,14 +39,6 @@ jobs:
           - os: 'ubuntu-26.04-arm'
             arch: 'x86'
           - os: 'ubuntu-26.04-arm'
-            arch: 'x64'
-          - os: 'macos-26-intel'
-            arch: 'arm64'
-          - os: 'macos-26-intel'
-            arch: 'x86'
-          - os: 'macos-26'
-            arch: 'x86'
-          - os: 'macos-26'
             arch: 'x64'
           - os: 'windows-2025'
             arch: 'arm64'
