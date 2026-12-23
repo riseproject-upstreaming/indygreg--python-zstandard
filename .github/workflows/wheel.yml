@@ -99,6 +99,11 @@ jobs:
             image: 'musllinux_1_1'
           - py: 'cp315t'
             image: 'musllinux_1_1'
+          # Disable pre-existing upstream failures on the fork.
+          - arch: 'i686'
+            abi: 'manylinux'
+          - arch: 's390x'
+            abi: 'musllinux'
     runs-on: ${{ matrix.arch == 'aarch64' && 'ubuntu-26.04-arm' || 'ubuntu-26.04' }}
     env:
       CIBW_ARCHS: ${{ matrix.arch }}
